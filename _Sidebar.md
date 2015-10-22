@@ -5,13 +5,6 @@
 * Sport en salle
 * Volley
 
-### Divers
-BAFA
-Permis Bâteau
-
-### Associations
-Bénévole : Restos du coeur
-
 ### Autres activités
 * Cuisine
 * Dessin
@@ -19,3 +12,11 @@ Bénévole : Restos du coeur
 * Photographie
 * Sculpture
 * Voyages
+
+### Divers
+BAFA
+Permis Bâteau
+
+### Associations
+Bénévole : Restos du coeur
+
