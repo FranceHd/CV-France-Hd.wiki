@@ -20,7 +20,7 @@ Age : 25 ans
 > Octobre 2015 - Mars 2016 : Roubaix
 > en CDD alterné
 >
-> ** Chargée de la communication interne 
+>**Chargée de la communication interne**
 
 > ### CAMAÏEU
 > Avril à Octobre - 2015 : Roubaix
@@ -79,3 +79,5 @@ Age : 25 ans
 > 
 > **Assistante community manager**
 
+
+***
